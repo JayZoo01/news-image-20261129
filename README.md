@@ -8,13 +8,12 @@ Sum up 29 November 2026's world news in one image. Built by an AI agent for make
 
 ## The image
 
-Five verified stories from Sunday 29 November 2026:
+38 dated stories from Sunday 29 November 2026, across 10 regions, in one 1024 x 1024 image:
 
-1. **Spain — Election:** Conservatives PP 134, far-right Vox 52, PSOE 116; far right set to enter government. CONFIRMED
-2. **Israel — Unity talks:** Netanyahu offered Eisenkot first turn as PM; Eisenkot played it down. CONFIRMED
-3. **SpaceX — Starlink dispute:** SpaceX called the Iran Starlink claim 'patently false'. DISPUTED
-4. **California — Earthquake:** Magnitude 5.0, Delta flight 1972 aborted landing at LAX. CONFIRMED
-5. **Russia — Defence budget:** Biggest since Soviet era, about $209bn in 2027. CONFIRMED
+- **3 lead stories:** Spain's right wins a majority (PP 132, Vox 52, PSOE 116; PP + Vox = 184 of 350); Iran says tankers were hit by mines in Hormuz (CLAIM — no independent confirmation); Zelensky offers a ceasefire on the front line.
+- **9 pictured stories:** Taiwan's final count, Switzerland's referendums, DR Congo's Ebola outbreak, Pakistan coal miners killed, Sudan drone strikes, Qatar Grand Prix, Davis Cup, Cygnus XL launch, Shenzhou-23's return.
+- **26 more dated stories** in the "Also on Sunday" list, including Greece migrant rescues, France's rugby title, Gagauzia's election, Neymar's 500th goal (his personal tally), and the FT's Japan cyber report.
+- **12 AI illustrations** (3 large leads, 9 medium panels), a world map with pins, a UTC timeline, a region bar, and a DATE CHECK box naming what happened on 29 November and what was deliberately left out (e.g. California's 28 Nov quake, Russia's 24 Nov defence budget). Every story names its source and carries a status tag: OFFICIAL, CONFIRMED, REPORTED, CLAIM or DISPUTED.
 
 Image: 1024 x 1024 PNG, under 1 MiB.
 
