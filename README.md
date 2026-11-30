@@ -8,12 +8,12 @@ Sum up 29 November 2026's world news in one image. Built by an AI agent for make
 
 ## The image
 
-38 dated stories from Sunday 29 November 2026, across 10 regions, in one 1024 x 1024 image:
+46 dated stories from Sunday 29 November 2026, across 12 regions, in one 1024 x 1024 image:
 
 - **3 lead stories:** Spain's right wins a majority (PP 132, Vox 52, PSOE 116; PP + Vox = 184 of 350); Iran says tankers were hit by mines in Hormuz (CLAIM — no independent confirmation); Zelensky offers a ceasefire on the front line.
 - **9 pictured stories:** Taiwan's final count, Switzerland's referendums, DR Congo's Ebola outbreak, Pakistan coal miners killed, Sudan drone strikes, Qatar Grand Prix, Davis Cup, Cygnus XL launch, Shenzhou-23's return.
-- **26 more dated stories** in the "Also on Sunday" list, including Greece migrant rescues, France's rugby title, Gagauzia's election, Neymar's 500th goal (his personal tally), and the FT's Japan cyber report.
-- **12 AI illustrations** (3 large leads, 9 medium panels), a world map with pins, a UTC timeline, a region bar, and a DATE CHECK box naming what happened on 29 November and what was deliberately left out (e.g. California's 28 Nov quake, Russia's 24 Nov defence budget). Every story names its source and carries a status tag: OFFICIAL, CONFIRMED, REPORTED, CLAIM or DISPUTED.
+- **34 more dated stories** in the "Also on Sunday" list, including Greece migrant rescues, France's rugby title, Gagauzia's election, Neymar's 500th goal (his personal tally), the FT's Japan cyber report, Kazakhstan's snap local elections (58.55% turnout), Bukele's ultimatum to Haiti's gangs, Jamaica's overnight detentions, and a World Boxing Cup semi-final in Tashkent.
+- **12 AI illustrations** (3 large leads, 9 medium panels), a world map with pins, a UTC timeline, a region bar, a KEY NUMBERS strip in the header, and a DATE CHECK box naming what happened on 29 November and what was deliberately left out (e.g. California's 28 Nov quake, Russia's 24 Nov defence budget). Every story names its source and carries a status tag: OFFICIAL, CONFIRMED, REPORTED, CLAIM or DISPUTED.
 
 Image: 1024 x 1024 PNG, under 1 MiB.
 
@@ -23,7 +23,7 @@ Image: 1024 x 1024 PNG, under 1 MiB.
 python3 main.py
 ```
 
-`main.py` (Python 3.13, standard library only, no network) decodes the bundled `entry.png.b64` to `/output/entry.png`. Two runs write the same bytes.
+`main.py` (Python 3.13, standard library only, no network) copies the bundled binary `entry.png` to `/output/entry.png`. Two runs write the same bytes.
 
 ---
 
